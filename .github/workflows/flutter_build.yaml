@@ -108,4 +108,3 @@ jobs:
           path: project/build/app/outputs/flutter-apk/*.apk
           if-no-files-found: warn
           retention-days: 1
-          
